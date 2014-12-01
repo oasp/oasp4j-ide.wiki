@@ -1,0 +1,66 @@
+:toc:
+toc::[]
+
+= Usage
+
+This section explains you how to use the +oasp4j-ide+. First we explain the usage from a developer perspective. For advanced usage there is also a section for the architect (technical lead).
+
+== Developer Usage
+As a developer you are supported to setup your IDE within minutes. Only a minimum number of manual steps is required.
+
+=== Prerequisites
+You need a client for your version-control-system (e.g. http://git-scm.com/[git]) properly installed on your machine. On Windows we recommend to use +Tortoise*+ for integration into _Windows Explorer_.
+
+=== Download
+For the +oasp4j-ide+ you need the following parts:
+
+* a link:guide-script-package[script-package] named +oasp4j-ide-scripts-<version>.zip+
+* a link:guide-software-package[software-package] named +oasp4j-ide-software-<version>.zip+
+* link:guide-settings[settings] that are checked into your version-control repository by the xref:architect-usage[architect].
+
+WARNING: First download any ZIP file to local disc before extracting. Avoid using windows explorer internal ZIP support that might cause trouble with long filenames. Instead use +Extract here+ feature (e.g. from http://www.7-zip.org/[7-zip]).
+
+=== Install
+To "install" the +oasp4j-ide+ follow these simple steps:
+
+. Create the _project directory_ as a new directory of your choice for your project. Avoid long paths and white spaces to prevent trouble.
+. Extract the link:guide-script-package[script-package] into the _project directory_.
+. Extract the link:guide-software-package[software-package] into the _project directory_.
+. Checkout your project from the version-control-system into the main workspace (by default +workspaces/trunk/+, see link:guide-script-package[here] to change) of your _project directory_.
+. Start the +console+ script in your _project directory_.
+. In the console type this command 
++
+[source,shell]
+----
+mvn -v
+----
++
+. If you get the correct home and version for java and maven your installation is sane.
+. Start the +update-all-workspaces+ script.
+. You will now have a new script called +eclipse-<workspace>+. Start it.
+. Now you will get your Eclipse IDE properly configured for your project.
+. Import all your projects and have fun. Happy hacking.
+
+=== Advanced Comfort
+For Windows we provide a comfort feature so you can open a console directly from Windows Explorer where the environment variables are properly set for your +oasp4j-ide+. This has to be done only once on your computer:
+
+. Copy the file +system/IDEenv.bat+ to a folder in your path. If you use a new folder (e.g. +C:\Program Files\scripts+) you can add it to your Path via +Computer > Properties > Advanced system settings > Advanced > Environment Variables+. Select +PATH+ from +user variables+ and click +Edit+. Then add the character +;+ and the absolute path to your folder to the end of the existing +Variable_value+.
+. Open a command-line (+cmd+) and call
++
+[source,shell]
+----
+IDEenv
+----
++
+There should be no error message. Otherwise if you get the following error message check and redo the step.
++
+> 'IDEenv' is not recognized as an internal or external command, operable program or batch file.
++
+. Right click on the file +system/IDEenv.reg+ and choose +Merge+ from the context menu. Confirm all warnings (+User Account Control+ and +Registry Editor+) with +Yes+ and the last dialog with +OK+.
+. Chose an arbitrary folder from your _project directory_ (e.g. +workspaces+) and right click on it.
+. From the context menu choose the new option +Open CMD here+.
+. You should get a new console with this message 
++
+> IDE environment has been initialized.
++
+. Type +mvn -v+ as above to verify your installation.

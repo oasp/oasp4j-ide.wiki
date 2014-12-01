@@ -1,0 +1,12 @@
+:toc:
+toc::[]
+
+= Script Package
+
+The +oasp4j-ide+ provides a script package that is also the core. It is a simple ZIP file named +oasp4j-ide-scripts-<version>.zip+ that you extract on your local disc.
+
+The sources of this package can be found https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-scripts[here]
+and the actual content that you will get as ZIP file comes from https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-scripts/src/main/resources[here].
+
+== Stable Release
+The latest stable release can be downloaded from http://todo[here].

@@ -1,0 +1,33 @@
+:toc:
+toc::[]
+
+= Settings
+
+The +oasp4j-ide+ requires settings to configure the arbitrary tools. These settings shall be distributed and maintained via the version-control-system (e.g. http://git-scm.com/[git]) of your project. To get an initial set of these settings we provide the https://github.com/oasp/oasp4j/tree/develop/settings[oasp4j-settings] as an initial script package that you can download from http://todo[here].
+
+== Customize Settings
+You can easily customize the settings for the requirements of your project. There should be one person in a project repsonsible for this. Many tools simply provide as simple configuration mechanism so the provided configuration is directly used from your locally checked out repository. For more complex tools consult the following sections.
+
+=== Eclipse Settings
+Eclipse stores its information in a +.metadata+ folder of your workspace. Unfortunately this is a complex mixture of different file-formats and aspects such as temporary data and valuable configuration as well for project specific settings as for developer specific UI custom tweaks.
+
+Therefore the settings provide templates for the eclipse workspace. These are merged with your existing settings so only the settings that should be managed by +oasp4j-ide+ are touched and the user can customize other settings in Eclipse to his personal needs.
+As described in the link:guide-usage[usage] you can setup or update all your Eclipse workspaces by just invoking the script +update-all-workspaces+.
+
+In the folder https://github.com/oasp/oasp4j/tree/develop/settings/eclipse/workspace[settings/eclipse/workspace] you will find the following sub-folders:
+
+* +setup+ +
+Contains settings that should be configured when a new workspace is initializes. After that the user remains control over these settings.
+* +update+ +
+Contains settings that are overridden with every update. These settings are enforced for every developer in the project (workspace encoding, code formatter, etc. should be identical for all developers in the project).
+
+Now if you want to modify any of these settings, you can find the proper template in these folders and modify it accordingly. Many fundamental settings can be found in the folder +.metadata/.plugins/org.eclipse.core.runtime/.settings+.
+
+However, you need a deeper understanding of the Eclipse workspace layout for this approach. To simplify this for you there is an easier way for settings that are already managed (e.g. if you want to modify code-style, compiler/javadoc warnings, etc.):
+
+* Simply setup and start your IDE as described in link:guide-usage[usage].
+* In Eclipse use the +Preferences+ dialog to perform the desired changes and confirm.
+* Shut down your Eclipse.
+* Run the script located in +scripts/update-eclipse-workspace-settings+ of your _project directory_.
+* Check the diff of your settings and verify that only desired changes have been made.
+* Commit the changes.
