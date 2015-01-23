@@ -37,7 +37,7 @@ mvn -v
 +
 . If you get the correct home and version for java and maven your installation is sane.
 . Start the +update-all-workspaces+ script.
-. You will now have a new script called +eclipse-<workspace>+. Start it.
+. You will now have a new scripts called +eclipse-<workspace>+ for each workspace. Start +eclipse-main+.
 . Now you will get your Eclipse IDE properly configured for your project.
 . Import all your projects and have fun. Happy hacking.
 
