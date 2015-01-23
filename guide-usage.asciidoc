@@ -26,7 +26,7 @@ To "install" the +oasp4j-ide+ follow these simple steps:
 . Create the _project directory_ as a new directory of your choice for your project. Avoid long paths and white spaces to prevent trouble.
 . Extract the link:guide-script-package[script-package] into the _project directory_.
 . Extract the link:guide-software-package[software-package] into the _project directory_.
-. Checkout your project from the version-control-system into the main workspace (by default +workspaces/trunk/+, see link:guide-script-package[here] to change) of your _project directory_.
+. Checkout your project from the version-control-system into the main workspace (+workspaces/main/+) of your _project directory_.
 . Start the +console+ script in your _project directory_.
 . In the console type this command 
 +
