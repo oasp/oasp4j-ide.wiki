@@ -47,7 +47,7 @@ If you are working on different branches in parallel you typically want to use m
 . Go to the +workspaces+ folder in your _project directory_ and create a new folder with the name of your choice (e.g. +release2.1+). 
 . Check out the according branch (typically into that workspace folder). 
 . Run the +update-all-workspaces+ script again and your workspace will be initialized. 
-. Start the according +eclipse-<workspace>+ and import your projects from the corresponding branch.
+. Start the according +eclipse-<workspace>+ script and import your projects from the corresponding branch.
 
 You can have multiple instances of eclipse running for each workspace in parallel. To distinguish these instances you will find the workspace name in the title of eclipse.
 
