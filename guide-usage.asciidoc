@@ -41,6 +41,16 @@ mvn -v
 . Now you will get your Eclipse IDE properly configured for your project.
 . Import all your projects and have fun. Happy hacking.
 
+=== Working with multiple workspaces
+If you are working on different branches in parallel you typically want to use multiple workspaces. 
+
+. Go to the +workspaces+ folder in your _project directory_ and create a new folder with the name of your choice (e.g. +release2.1+). 
+. Check out the according branch (typically into that workspace folder). 
+. Run the +update-all-workspaces+ script again and your workspace will be initialized. 
+. Start the according +eclipse-<workspace>+ and import your projects from the corresponding branch.
+
+You can have multiple instances of eclipse running for each workspace in parallel. To distinguish these instances you will find the workspace name in the title of eclipse.
+
 === Advanced Comfort
 For Windows we provide a comfort feature so you can open a console directly from Windows Explorer where the environment variables are properly set for your +oasp4j-ide+. This has to be done only once on your computer:
 
