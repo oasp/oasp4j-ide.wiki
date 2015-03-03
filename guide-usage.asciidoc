@@ -14,9 +14,11 @@ You need a client for your version-control-system (e.g. http://git-scm.com/[git]
 === Download
 For the +oasp4j-ide+ you need the following parts:
 
-* a link:guide-script-package[script-package] named +oasp4j-ide-scripts-<version>.zip+
+* http://repo1.maven.org/maven2/io/oasp/java/ide/oasp4j-ide-scripts/[oasp4j-ide-scripts] +
+the link:guide-script-package[script-package] named +oasp4j-ide-scripts-<version>.zip+
 * a link:guide-software-package[software-package] named +oasp4j-ide-software-<version>.zip+
-* link:guide-settings[settings] that are checked into your version-control repository by the xref:architect-usage[architect].
+* http://repo1.maven.org/maven2/io/oasp/java/ide/oasp4j-ide-settings/[oasp4j-ide-settings] +
+the link:guide-settings[settings] that are checked into your version-control repository by the xref:architect-usage[architect].
 
 WARNING: First download any ZIP file to local disc before extracting. Avoid using windows explorer internal ZIP support that might cause trouble with long filenames. Instead use +Extract here+ feature (e.g. from http://www.7-zip.org/[7-zip]).
 
