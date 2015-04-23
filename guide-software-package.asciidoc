@@ -39,6 +39,7 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 . Install http://basti1302.github.com/startexplorer/update/[StartExplorer] (for support to open current item in file manager of your OS)
 . Install http://download.eclipse.org/egit/github/updates/[github mylyn integration]
 . Install http://www.soapui.org/eclipse/update/site.xml[SoapUI for service testing]
+. Install http://regex-util.sourceforge.net/update/[regex util]
 . Install https://m-m-m.github.io/eclipse-templatevariables/latest[TemplateVariables for advanced JDT templates]
 . In mylyn (+Task List+ view) click +Add Repository+ and then +Install More Connectors...+
 .. Install +hudson/jenkins+ connector
