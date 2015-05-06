@@ -31,11 +31,10 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 . Install http://andrei.gmxhome.de/eclipse/[any edit tools] (for easy compare with clipboard, etc.)
 . Install http://eclipse-cs.sf.net/update/[eclipse-cs] (for checkstyle support)
 . Install http://findbugs.cs.umd.edu/eclipse/[findbugs] (for findbugs support)
-. Install http://dist.sonar-ide.codehaus.org/eclipse/[sonar-ide] (for SonarQube support)
 . Install http://update.eclemma.org/[EclEmma] (for JUnit code coverage)
 . Install http://www.objectaid.net/update[ObjectAid] (for UML support)
-. Install http://subclipse.tigris.org/update_1.10.x[subclipse] (in case SVN support is needed)
-. Install http://dist.springsource.com/release/TOOLS/update/e4.4/[STS] (in case Spring Tools are needed)
+. Install http://subclipse.tigris.org/update_1.10.x[subclipse] (in case SVN support is needed. Exclude Subclipse Integration for Mylyn, Subversion Revision Graph and JNA Library)
+. Install http://dist.springsource.com/release/TOOLS/update/e4.4/[STS] (in case Spring Tools are needed. Install Spring IDE [AOP | Batch | Security] Extension, Spring IDE Maven Support, Eclipse Quicksearch and Spring IDE Core)
 . Install http://basti1302.github.com/startexplorer/update/[StartExplorer] (for support to open current item in file manager of your OS)
 . Install http://marketplace.eclipse.org/content/tm-terminal[TM Terminal]
 . Install http://download.eclipse.org/egit/github/updates/[github mylyn integration]
@@ -51,7 +50,8 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 .. Start the +lombok.jar+ to launch the installer UI.
 .. Click +Specify location...+ and choose your +eclipse+ folder.
 .. Click +Install/Update+.
-.. Quite the installer
+.. Quit the installer
+. Install http://dist.sonar-ide.codehaus.org/eclipse/[sonar-ide] (for SonarQube support)
 . Test your Eclipse distribution.
 
 Please read the license agreements of each plugin and only install what is suitable for you.
