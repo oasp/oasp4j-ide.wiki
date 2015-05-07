@@ -59,3 +59,5 @@ Please read the license agreements of each plugin and only install what is suita
 
 == Creating the Software Package
 Finally you create a ZIP from your software folder. Open it and ensure the it has the specified xref:layout[layout] (it contains the +software+ folder as root with the tool folders inside).
+
+You may want to use our https://github.com/oasp/oasp4j-ide/blob/master/oasp4j-ide-software/build.xml[ant script] for building the ZIP.
