@@ -43,6 +43,7 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 . Install https://m-m-m.github.io/eclipse-templatevariables/latest[TemplateVariables for advanced JDT templates]
 . If not already available install http://download.eclipse.org/technology/m2e/releases/[m2e] (for maven support)
 . Install http://ifedorenko.github.com/m2e-extras/[m2e dynamic source code lookup] (as workaround if you can not see source-code while debugging maven projects)
+. Ensure you have https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-software/oasp4j-ide-eclipse-m2e[oasp4j-ide-eclipse-m2e] checked out and import this into your eclipse as existing Maven project. This will trigger the download and installation of some m2e extensions.
 . If not already available install http://download.eclipse.org/egit/updates[egit] (for git support)
 . In mylyn (+Task List+ view) click +Add Repository+ and then +Install More Connectors...+
 .. Install +hudson/jenkins+ connector
