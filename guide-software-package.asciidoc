@@ -19,6 +19,10 @@ So for each tool you have a simple folder inside the +software+ folder that is n
 
 By intension the tool folders do not contain the version of the tool as configurations may refer to tools via their path and the idea is that the software package can be updated easy and smooth.
 
+== Customization of environment
+
+If a tool needs extra initialization, you can create a batch file named "ide-config.bat" inside the tool directory. This file will be called during environment initialization (for example when a user opens "console.bat"), and allows you to do additional init work, without changing the main oasp-ide script files.
+
 == Tools
 For most of the tools you just download the official release and add the content to the folder in the layout above (resulting in e.g. +software/maven/bin/mvn+ and NOT +software/maven/apache-maven-3.2.0/bin/mvn+).
 However, there are some specials to care about.
