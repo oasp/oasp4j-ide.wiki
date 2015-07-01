@@ -56,7 +56,7 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 .. Click +Specify location...+ and choose your +eclipse+ folder.
 .. Click +Install/Update+.
 .. Quit the installer
-. Install http://dist.sonar-ide.codehaus.org/eclipse/[sonar-ide] (for SonarQube support)
+. Install http://downloads.sonarsource.com/eclipse/eclipse/[sonar-ide] (for SonarQube support)
 . Test your Eclipse distribution.
 
 Please read the license agreements of each plugin and only install what is suitable for you.
