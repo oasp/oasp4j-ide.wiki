@@ -2,6 +2,6 @@
 
 Welcome to the OASP4J IDE! This is a tool to automatically setup and update the IDE (integrated development environment) of Java projects. It is part of the http://oasp.github.io/oasp4j[Open Application Standard Platform for Java (OASP4J)].
 
-To get started see our oasp.github.io/oasp4j-ide/presentations/overview/oasp4j-ide.html[slides], check our link:features[] and see our link:guide-usage[usage guide].
+To get started see our https://oasp.github.io/oasp4j-ide/presentations/overview/oasp4j-ide.html[slides], check our link:features[] and see our link:guide-usage[usage guide].
 
 
