@@ -9,4 +9,4 @@ The sources of this package can be found https://github.com/oasp/oasp4j-ide/tree
 and the actual content that you will get as ZIP file comes from https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-scripts/src/main/resources[here].
 
 == Stable Release
-The latest stable release can be downloaded from http://todo[here].
+The latest stable release can be downloaded from http://repo1.maven.org/maven2/io/oasp/java/ide/[here].
