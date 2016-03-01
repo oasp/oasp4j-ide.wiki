@@ -16,7 +16,7 @@ We provide configuration templates for the different tools. The technical lead o
 * *Maintainable* +
 The configuration templates are committed to your version-control-system (VCS) (whatever it may be).  Developers get the updates from VCS and click a single script to update the settings in all workspaces.
 * *Customizable* +
-You need an additional tool that we never heard of. Put it in the +software+ folder of the link:guide-software-package[software-package]. If it contains a +bin+ folder this is automatically added the +PATH+ variable when you open a console from +oasp4j-ide+. +
+You need an additional tool that we never heard of? Put it in the +software+ folder of the link:guide-software-package[software-package]. If it contains a +bin+ folder this is automatically added the +PATH+ variable when you open a console from +oasp4j-ide+. +
 Further you can define user-specific settings in +variables-customized+ (see link:guide-script-package[script-package]) and project specific settings in +ide-properties+ (within your VCS settings).
 * *Multi-tenancy* +
 Have as many instances of the +oasp4j-ide+ "installed" on your machine for different projects with different tools, tool versions and configurations. No physical installation and no tweaking of your operating system. "Installations" of +oasp4j-ide+ do not interfere with each other nor with other installed software.
