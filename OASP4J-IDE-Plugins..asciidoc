@@ -1,0 +1,7 @@
+:toc: macro
+toc::[]
+
+= OASP4J IDE Plugins: 
+
+OASP4J IDE comes with preinstalled and preconfigured plugins which comes handy in assessing code quality .Details of this plugins can be found as below.
+
