@@ -30,5 +30,6 @@ The set of rules used to check your code is highly configurable. A Checkstyle co
 You can create custom configurations using the plugin's Checkstyle configuration editor or even use an existing Checkstyle configuration file from an external location.
 
 You can see violations in your workspace as shown in below figure.
+image:D:\Users\pbelorka\Pictures\checkstyle.png[Image depicts checkstyle vioaltions and warnings in IDE]
 
 
