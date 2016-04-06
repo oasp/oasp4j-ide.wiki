@@ -3,5 +3,6 @@ toc::[]
 
 = OASP4J IDE Plugins: 
 
+Since an application’s code can greatly vary, and every program can be written in lots of ways without being semantically different, most tools use some kind of a probabilistic approach, usually based on pattern matching, to determine which pieces of code should be reviewed. These hints are a real time-saver, helping you to review incoming changes and prevent bugs from propagating into the released artifacts. Here are a few categories of static code analysis that development teams can consider:
 OASP4J IDE comes with preinstalled and preconfigured plugins which comes handy in assessing code quality .Details of this plugins can be found as below.
 
