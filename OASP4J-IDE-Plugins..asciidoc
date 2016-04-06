@@ -37,20 +37,20 @@ So, once projects are created, follow steps mentioned below, to activate checkst
 . Open the properties of the project you want to get checked.
 
 
-image::images/checkstyle2.png["Project properties", width = "600" , link="images/checkstyle2.png"]  
+   image::images/checkstyle2.png["Project properties", width = "600" , link="images/checkstyle2.png"]  
 
 
 
 . Select the Checkstyle section within the properties dialog .  
 
    
-image::images\checkstyle3.png[select checkStyle]  
+     image::images\checkstyle3.png[select checkStyle]  
 
 
 . Activate Checkstyle for your project by selecting the Checkstyle active for this project check box and press OK
 
 
-image::images\checkstyle4.png[select checkStyle active]  
+     image::images\checkstyle4.png[select checkStyle active]  
 
 
 
