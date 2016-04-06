@@ -3,6 +3,16 @@ toc::[]
 
 = OASP4J IDE Plugins: 
 
-Since an application’s code can greatly vary, and every program can be written in lots of ways without being semantically different, most tools use some kind of a probabilistic approach, usually based on pattern matching, to determine which pieces of code should be reviewed. These hints are a real time-saver, helping you to review incoming changes and prevent bugs from propagating into the released artifacts. Here are a few categories of static code analysis that development teams can consider:
-OASP4J IDE comes with preinstalled and preconfigured plugins which comes handy in assessing code quality .Details of this plugins can be found as below.
+Since an application’s code can greatly vary, and every program can be written in lots of ways without being semantically different, OASP4J IDE comes with preinstalled and preconfigured plugins that use some kind of a probabilistic approach, usually based on pattern matching, to determine which pieces of code should be reviewed. These hints are a real time-saver, helping you to review incoming changes and prevent bugs from propagating into the released artifacts. It provides, CheckStyle,PMD, SonarQube,FindBugs.
+Details of each can be found in subsequent sections.
 
+==CheckStyle
+
+=== What is CheckStyle?
+
+link : http://eclipse-cs.sourceforge.net/[CheckStyle] is a Open Source development tool to help you ensure that your Java code adheres to a set of coding standards. Checkstyle does this by inspecting your Java source code and pointing out items that deviate from a defined set of coding rules. 
+
+With the Checkstyle IDE Plugin your code is constantly inspected for coding standard deviations. Within the Eclipse workbench you are immediately notified of problems via the Eclipse Problems View and source code annotations similar to compiler errors or warnings.
+This ensures an extremely short feedback loop right at the developers fingertips.
+
+===
