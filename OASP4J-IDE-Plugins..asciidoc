@@ -81,8 +81,24 @@ It scans your code for bugs, breaking down the list of bugs in your code into a 
 
 === Installation and Usage.
 
-OASP4J IDE comes preinstalled with FindBugs plugin. Follow below mention steps to configure it.
+OASP4J IDE comes preinstalled with FindBugs plugin. 
+
+You can configure that FindBugs should run automatically for a selected project. For this right-click on a project and select Properties from the popup menu. via the project properties. Select FindBugs → Run automatically  as shown below.
+
+image::images\FindBugs1.png[configure FindBugs]
+
+
 To run the error analysis of FindBugs on a project, right-click on it and select the Find Bugs... → Find Bugs menu entry. 
+
+image::images\FindBugs2.png[error analysis]
+
+Plugin provides specialized views to see the reported error messages. Select Window → Show View → Other... to access the views. 
+The FindBugs error messages are also displayed in the Problems view or as decorators in the Package Explorer view.
+
+image::images\FindBugs3.png[bug Explorer]
+
+
+
 
 
 
