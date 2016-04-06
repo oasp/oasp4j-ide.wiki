@@ -29,9 +29,9 @@ Once installation of IDE is done and projects are created or checked out , check
 The set of rules used to check your code is highly configurable. A Checkstyle configuration specifies which check rules are validated against your code and with which severity violations will be reported. Once defined a Checkstyle configuration can be used across multiple projects. The IDE comes with several pre-defined Checkstyle configurations.
 You can create custom configurations using the plugin's Checkstyle configuration editor or even use an existing Checkstyle configuration file from an external location.
 
-You can see violations in your workspace as shown in below figure.      
-
-image:D:\Users\pbelorka\Pictures\checkstyle.pngimage::D:\Users\pbelorka\Pictures\checkstyle.png[Image shows checkstyle violations.]
+You can see violations in your workspace as shown in below figure. 
+     
+image::D:\Users\pbelorka\Pictures\checkstyle.png[Image shows checkstyle violations.]
 
 
 
