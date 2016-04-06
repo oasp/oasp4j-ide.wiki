@@ -49,10 +49,11 @@ So, once projects are created, follow steps mentioned below, to activate checkst
 
 image::images\checkstyle4.png[select checkStyle]  
 
+
 Now Checkstyle should begin checking your code. This may take a while depending on how many source files your project contains. 
 The Checkstyle Plug-in uses background jobs to do its work - so while Checkstyle audits your source files you should be able to continue your work.
 After Checkstyle has finished checking your code please look into your Eclipse Problems View. 
- The should be some warnings from Checkstyle. This warnings point to the code locations where your code violates the preconfigured Checks configuration.
+There should be some warnings from Checkstyle. This warnings point to the code locations where your code violates the preconfigured Checks configuration.
 
 
 
