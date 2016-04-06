@@ -22,14 +22,26 @@ Checkstyle Plugin helps you define and easily apply those common rules.
 
 The plugin uses a project builder to check your project files with Checkstyle. Assuming the IDE Auto-Build feature is enabled each modification of a project file will immediately get checked by Checkstyle on file save - giving you immediate feedback about the changes you made. To use a simple analogy, the Checkstyle Plug-in works very much like a compiler but instead of producing .class files it produces warnings where your code violates the Checkstyle rules. The discovered deviations are accessible in the Eclipse Problems View, as code editor annotations and via additional Checkstyle violations views.
 
-=== Installation and Usage
+=== Installation
 
-Once installation of IDE is done and projects are created or checked out , checkstyle is enabled by default and will show you violations if any.
-
+After IDE installation, IDE provides default checkstyle configuration file which has certain check rules specified .
 The set of rules used to check your code is highly configurable. A Checkstyle configuration specifies which check rules are validated against your code and with which severity violations will be reported. Once defined a Checkstyle configuration can be used across multiple projects. The IDE comes with several pre-defined Checkstyle configurations.
 You can create custom configurations using the plugin's Checkstyle configuration editor or even use an existing Checkstyle configuration file from an external location.
 
 You can see violations in your workspace as shown in below figure. 
+image::images/checkstyle.png[It depicts violations shown by checkstyle]
+
+=== Usage
+So, once projects are created, follow steps mentioned below, to activate checkstyle:
+. Open the properties of the project you want to get checked.
+image::images\checkstyle2.png[Project properties] 
+
+. Select the Checkstyle section within the properties dialog 
+
+
+
+ 
+
      
 
 
