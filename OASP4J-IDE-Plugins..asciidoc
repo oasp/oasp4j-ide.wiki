@@ -47,13 +47,23 @@ So, once projects are created, follow steps mentioned below, to activate checkst
 . Activate Checkstyle for your project by selecting the Checkstyle active for this project check box and press OK
 
 
-image::images\checkstyle4.png[select checkStyle]  
+image::images\checkstyle4.png[select checkStyle active]  
+
 
 
 Now Checkstyle should begin checking your code. This may take a while depending on how many source files your project contains. 
 The Checkstyle Plug-in uses background jobs to do its work - so while Checkstyle audits your source files you should be able to continue your work.
 After Checkstyle has finished checking your code please look into your Eclipse Problems View. 
 There should be some warnings from Checkstyle. This warnings point to the code locations where your code violates the preconfigured Checks configuration.
+
+
+image::images\checkstyle5.png[show view]  
+
+
+
+You can navigate to the problems in your code by double-clicking the problem in you problems view. 
+On the left hand side of the editor an icon is shown for each line that contains a Checkstyle violation. Hovering with your mouse above this icon will show you the problem message. 
+Also note the editor annotations - they are there to make it even easier to see where the problems are.
 
 
 
