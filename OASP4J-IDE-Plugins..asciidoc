@@ -100,6 +100,25 @@ image::images\FindBugs3.png[ShowView bug Explorer]
 image::images\FindBugs4.png[bug Explorer]
 
 
+== PMD
+
+=== What is PMD ?
+
+PMD is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, XML, XSL.
+Additionally it includes CPD, the copy-paste-detector. CPD finds duplicated code in Java, C, C++, C#, PHP, Ruby, Fortran, JavaScript. 
+ 
+=== Why to use it?
+ 
+It uses “rulesets” allow you to check your code for almost every wrong language use pattern you can come up with, and copy-paste detection to make it easier for you to follow the best practices of code reuse.
+
+
+
+
+
+
+
+
+
 
 
 
