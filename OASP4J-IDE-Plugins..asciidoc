@@ -69,6 +69,32 @@ On the left hand side of the editor an icon is shown for each line that contains
 Also note the editor annotations - they are there to make it even easier to see where the problems are.
 
 
+== FindBugs:
+
+=== What is FindBugs?
+
+http://findbugs.sourceforge.net/[FindBugs]is an open source project for a static analysis of the Java bytecode to identify potential software bugs. Findbugs provides early feedback about potential errors in the code. 
+
+=== Why to use it?
+
+It scans your code for bugs, breaking down the list of bugs in your code into a ranked list on a 20-point scale. The lower the number, the more hardcore the bug.This helps the developer to access these problems early in the development phase.
+
+=== Installation and Usage.
+
+OASP4J IDE comes preinstalled with FindBugs plugin. Follow below mention steps to configure it.
+To run the error analysis of FindBugs on a project, right-click on it and select the Find Bugs... → Find Bugs menu entry. 
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
