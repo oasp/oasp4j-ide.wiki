@@ -31,7 +31,7 @@ You can create custom configurations using the plugin's Checkstyle configuration
 
 You can see violations in your workspace as shown in below figure. 
      
-image::D:\Users\pbelorka\Pictures\checkstyle.png[Image shows checkstyle violations.]
+
 
 
 
