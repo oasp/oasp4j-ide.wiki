@@ -95,9 +95,9 @@ image::images\FindBugs2.png[error analysis]
 Plugin provides specialized views to see the reported error messages. Select Window → Show View → Other... to access the views. 
 The FindBugs error messages are also displayed in the Problems view or as decorators in the Package Explorer view.
 
-image::images\FindBugs3.png[bug Explorer]
+image::images\FindBugs3.png[ShowView bug Explorer]
 
-
+image::images\FindBugs4.png[bug Explorer]
 
 
 
