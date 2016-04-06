@@ -32,7 +32,8 @@ You can see violations in your workspace as shown in below figure.
 image::images/checkstyle.png[It depicts violations shown by checkstyle]
 
 === Usage
-So, once projects are created, follow steps mentioned below, to activate checkstyle:
+So, once projects are created, follow steps mentioned below, to activate checkstyle:   
+
 . Open the properties of the project you want to get checked.
    
 image::images\checkstyle2.png[Project properties] 
