@@ -145,11 +145,12 @@ image::images/sonarqube1.png["sonarqube1", width = "800" , link="images/sonarqub
 &#160; +
 
 
-  SonarQube in Eclipse is pre-configured to access a local SonarQube server listening on http://localhost:9000/. 
-  You can edit this server, delete it or add new ones.By default, user and password is "admin".
+
+SonarQube in Eclipse is pre-configured to access a local SonarQube server listening on http://localhost:9000/. 
+You can edit this server, delete it or add new ones.By default, user and password is "admin".
 
 
-. Linking a project to one analysed on sonar server
+ Linking a project to one analysed on sonar server
 
 
 [[img-associate-with-sonarqube]]
