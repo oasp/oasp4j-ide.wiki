@@ -120,6 +120,15 @@ PMD warning and problems are not exactly errors, but shows that particular code 
 
 
 
+== SonarQube
+
+=== what is SonarQube?
+
+http://www.sonarqube.org/ [SonarQube] is an open platform to manage code quality.
+SonarQube is a web-based application. Rules, alerts, thresholds, exclusions, settings… can be configured online. By leveraging its database, SonarQube not only allows to combine metrics altogether but also to mix them with historical measures.
+
+
+
 
 
 
