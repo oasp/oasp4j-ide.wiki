@@ -136,6 +136,15 @@ PMD helps to find empty try/catch/finally statements, while/if statements, unnec
 PMD warning and problems are not exactly errors, but shows that particular code need to be improved.
 
 === Installation and Usage
+OASP4J IDE can be used to accommodate PMD plugin as well.
+For PMD installation,
+You just need to go “Help” -> “Eclipse Marketplace…” and search for “eclipse-pmd”. Than hit “Install” and follow instructions.
+So to turn it on, right click on project -> “Preferences” -> “PMD” -> “Enable PMD for this project” -> “Add…”. Now you should pick a location of PMD ruleset file. 
+Location for PMD rule set file in IDE is in settings folder, go to PMD folder and you will file a ruleset file.
+So now we should have rulset configured and working.
+
+
+
 
 
 
