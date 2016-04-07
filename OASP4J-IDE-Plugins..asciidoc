@@ -230,6 +230,26 @@ image::images/eclipse-settings.png["eclipse-settings", width = "600" , link="ima
 
 &#160; +
 
+To analyse a project, right click on project , select SonarQube->Analyse.
+
+[[img-analyse-project]]
+.Analyse-project
+image::images/analyse-project.png["analyse-project", width = "600" , link="images/analyse-project.png"] 
+
+&#160; +
+
+To look for sonarqube analysed issue, go to Window->Show View-> Others->SonarQube->SonarQube Issues.
+Now you can see issues in soanrqube issues tab as shown
+
+[[img-sonarQube-issues-view]]
+.SonarQube-issues-view
+image::images/sonarQube-issues-view.png["sonarQube-issues-view", width = "600" , link="images/sonarQube-issues-view.png"] 
+
+&#160; +
+
+
+
+
 
 
 
