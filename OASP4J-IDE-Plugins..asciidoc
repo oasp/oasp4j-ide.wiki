@@ -103,13 +103,20 @@ image::images\FindBugs4.png[bug Explorer]
 == PMD
 
 === What is PMD ?
+https://pmd.github.io/[PMD] stands for Programming Mistake Detector. It is a free source code analysis tool which helps you to find the bugs in your java code and improve the code quality.
+ 
+=== Why to use it?
 
 PMD is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, XML, XSL.
 Additionally it includes CPD, the copy-paste-detector. CPD finds duplicated code in Java, C, C++, C#, PHP, Ruby, Fortran, JavaScript. 
- 
-=== Why to use it?
- 
 It uses “rulesets” allow you to check your code for almost every wrong language use pattern you can come up with, and copy-paste detection to make it easier for you to follow the best practices of code reuse.
+PMD helps to find empty try/catch/finally statements, while/if statements, unnecessary object creation etc.
+PMD warning and problems are not exactly errors, but shows that particular code need to be improved.
+
+=== Installation and Usage
+
+
+
 
 
 
