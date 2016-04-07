@@ -137,10 +137,6 @@ PMD warning and problems are not exactly errors, but shows that particular code 
 
 === Installation and Usage
 OASP4J IDE can be used to accommodate PMD plugin as well.
-For PMD installation,
-You just need to go “Help” -> “Eclipse Marketplace…” and search for “eclipse-pmd”. Than hit “Install” and follow instructions.
-So to turn it on, right click on project -> “Preferences” -> “PMD” -> “Enable PMD for this project” -> “Add…”. Now you should pick a location of PMD ruleset file. 
-Location for PMD rule set file in IDE is in settings folder, go to PMD folder and you will file a ruleset file.
 For Installing PMD Plugin from eclipse, select Help->Install New Software Then click add, then provide Name as PMD and Location as "http://sourceforge.net/projects/pmd/files/pmd-eclipse/update-site/"
 Then select the PMD version click next and accept the license details, it will install the PMD.
 
@@ -154,6 +150,17 @@ Here you can apply PMD Rules, in order to utilizing different rules on PMD bug p
 [[img-pmd_config]]
 .PMD_config
 image::images/pmd_config.png["pmd_config", width = "800" , link="images/pmd_config.png"] 
+
+&#160; +
+
+* Running PMD *
+
+Then, Build the project using Project->Build Project. Right click on the project, and run the PMD according to following screenshot.
+
+
+[[img-pmd_run]]
+.PMD_run
+image::images/pmd_run.png["pmd_run", width = "800" , link="images/pmd_run.png"] 
 
 &#160; +
 
