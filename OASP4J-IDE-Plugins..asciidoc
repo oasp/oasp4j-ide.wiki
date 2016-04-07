@@ -136,7 +136,9 @@ SonarQube has got a very efficient way of navigating, a balance between high-lev
 OASP4J IDE comes preinstalled with SonarQube.
 To configure it , please follow below steps:
 
-.  Go to Window > Preferences > SonarQube > Servers.
+
+Go to Window > Preferences > SonarQube > Servers.
+
 
 [[img-sonarqube1]]
 Configure_in_IDE
@@ -150,16 +152,27 @@ SonarQube in Eclipse is pre-configured to access a local SonarQube server listen
 You can edit this server, delete it or add new ones.By default, user and password is "admin".
 
 
- Linking a project to one analysed on sonar server
+  Linking a project to one analysed on sonar server
+
 
 
 [[img-associate-with-sonarqube]]
-associate-with-sonarqube
+.associate-with-sonarqube
 image::images/associate-with-sonarqube.png["associate-with-sonarqube", width = "600" , link="images/associate-with-sonarqube.png"] 
 
 &#160; +
 
+
+In the SonarQube project text field, start typing the name of the project and select it in the list box:
    
+
+[[img-link-with-project]]
+.link-with-project
+image::images/link-with-project.png["link-with-project", width = "600" , link="images/link-with-project.png"] 
+
+&#160; +
+
+
 
 
 
