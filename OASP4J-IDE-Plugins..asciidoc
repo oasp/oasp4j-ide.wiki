@@ -186,13 +186,7 @@ image::images/pmd_generate_reports.png["pmd_generate_reports", width = "800" , l
 
 &#160; +
 
-
-
-
-
-
-
-
+Now you can see the generated reports inside the project folder .
 
 
 == SonarQube
