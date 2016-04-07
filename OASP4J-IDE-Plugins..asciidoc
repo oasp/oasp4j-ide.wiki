@@ -153,7 +153,7 @@ image::images/pmd_config.png["pmd_config", width = "800" , link="images/pmd_conf
 
 &#160; +
 
-* Running PMD *
+*Running PMD*
 
 Then, Build the project using Project->Build Project. Right click on the project, and run the PMD according to following screenshot.
 
@@ -226,7 +226,7 @@ SonarQube in Eclipse is pre-configured to access a local SonarQube server listen
 You can edit this server, delete it or add new ones.By default, user and password is "admin".If sonar service is started properly, test connection will give you successful result.
 
 
-Linking a project to one analysed on sonar server.Maven projects are autonm
+Linking a project to one analysed on sonar server.
 
 
 
