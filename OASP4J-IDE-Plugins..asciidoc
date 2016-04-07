@@ -141,7 +141,21 @@ For PMD installation,
 You just need to go “Help” -> “Eclipse Marketplace…” and search for “eclipse-pmd”. Than hit “Install” and follow instructions.
 So to turn it on, right click on project -> “Preferences” -> “PMD” -> “Enable PMD for this project” -> “Add…”. Now you should pick a location of PMD ruleset file. 
 Location for PMD rule set file in IDE is in settings folder, go to PMD folder and you will file a ruleset file.
-So now we should have rulset configured and working.
+For Installing PMD Plugin from eclipse, select Help->Install New Software Then click add, then provide Name as PMD and Location as "http://sourceforge.net/projects/pmd/files/pmd-eclipse/update-site/"
+Then select the PMD version click next and accept the license details, it will install the PMD.
+
+*PMD Eclipse Configuration*
+
+After install, you can configure PMD from eclipse, Window->Preferences->Java->PMD
+
+Here you can apply PMD Rules, in order to utilizing different rules on PMD bug patterns, you can also configure different reports here
+
+
+[[img-pmd_config]]
+.PMD_config
+image::images/pmd_config.png["pmd_config", width = "800" , link="images/pmd_config.png"] 
+
+&#160; +
 
 
 
