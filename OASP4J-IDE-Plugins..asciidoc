@@ -136,6 +136,8 @@ SonarQube has got a very efficient way of navigating, a balance between high-lev
 OASP4J IDE comes preinstalled with SonarQube.
 To configure it , please follow below steps:
 
+If your project is not already under analysis, you'll need to declare it through the SonarQube web interface as described http://docs.sonarqube.org/display/SONAR/Project+Existence[here]. 
+Once your project exists in SonarQube, you're ready to get started with SonarQube in Eclipse.
 
 Go to Window > Preferences > SonarQube > Servers.
 
@@ -153,7 +155,7 @@ SonarQube in Eclipse is pre-configured to access a local SonarQube server listen
 You can edit this server, delete it or add new ones.By default, user and password is "admin".
 
 
-Linking a project to one analysed on sonar server
+Linking a project to one analysed on sonar server.Maven projects are autonm
 
 
 
