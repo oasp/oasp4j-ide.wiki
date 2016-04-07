@@ -230,9 +230,9 @@ Linking a project to one analysed on sonar server.Maven projects are autonm
 
 
 
-[[img-associate-with-sonarqube]]
-.associate-with-sonarqube
-image::images/associate-with-sonarqube.png["associate-with-sonarqube", width = "600" , link="images/associate-with-sonarqube.png"] 
+[[img-associate-sonarqube]]
+.associate-sonarqube
+image::images/associate-sonarqube.png["associate-sonarqube", width = "600" , link="images/associate-sonarqube.png"] 
 
 &#160; +
 
