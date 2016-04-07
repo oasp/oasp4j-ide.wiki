@@ -172,6 +172,39 @@ image::images/link-with-project.png["link-with-project", width = "600" , link="i
 
 &#160; +
 
+Click on Finish. Your project is now associated to one analyzed on your SonarQube server.
+
+Changing linkage
+
+At any time, it is possible to change the project association.
+
+To do so, right-click on the project in the Project Explorer, and then SonarQube > Change Project Association...:
+
+[[img-change-link-with-project]]
+.change-link-with-project
+image::images/change-link-with-project.png["change-link-with-project", width = "600" , link="images/change-link-with-project.png"] 
+
+&#160; +
+
+Unlinking a Project
+
+To do so, right-click on the project in the Project Explorer, and then SonarQube > Remove SonarQube Nature.
+
+[[img-unlink-with-project]]
+.unlink-with-project
+image::images/unlink-with-project.png["unlink-with-project", width = "600" , link="images/unlink-with-project.png"] 
+
+&#160; +
+
+
+
+
+
+
+
+
+
+
 
 
 
