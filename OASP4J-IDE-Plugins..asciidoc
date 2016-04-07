@@ -205,7 +205,7 @@ SonarQube has got a very efficient way of navigating, a balance between high-lev
 OASP4J IDE comes preinstalled with SonarQube.
 To configure it , please follow below steps:
 
-First of all, you need to start sonar service.For that , from softwares folder in extracted from OASP4j IDE zip, choose sonarqube->bin-><<choose appropriate folder according to your OS>>-->and execute startSonar bat file.
+First of all, you need to start sonar service.For that , from softwares folder in extracted from OASP4j IDE zip, choose sonarqube->bin-><choose appropriate folder according to your OS>-->and execute startSonar bat file.
 
 If your project is not already under analysis, you'll need to declare it through the SonarQube web interface as described http://docs.sonarqube.org/display/SONAR/Project+Existence[here]. 
 Once your project exists in SonarQube, you're ready to get started with SonarQube in Eclipse.
@@ -232,7 +232,7 @@ Linking a project to one analysed on sonar server.Maven projects are autonm
 
 [[img-associate-sonarqube]]
 .associate-sonarqube
-image::images/associate-sonarqube.png["associate-sonarqube", width = "600" , link="images/associate-sonarqube.png"] 
+image::images/associate-sonarqube.png["associate-sonarqube", width = "900" , link="images/associate-sonarqube.png"] 
 
 &#160; +
 
