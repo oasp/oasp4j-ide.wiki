@@ -129,6 +129,14 @@ SonarQube is a web-based application. Rules, alerts, thresholds, exclusions, set
 
 === Why to use it?
 It covers seven aspects of code quality like junits, coding rules,comments,complexity,duplications, architecture and design and potential bugs.
+SonarQube has got a very efficient way of navigating, a balance between high-level view, dashboard and defect hunting tools. This enables to quickly uncover projects and / or components that are in analysis to establish action plans.
+
+=== Installation and usage:
+ OASP4J IDE comes preinstalled with SonarQube.
+To configure it , please follow below steps:
+
+. 
+
 
 
 
