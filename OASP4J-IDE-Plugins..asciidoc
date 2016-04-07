@@ -29,7 +29,12 @@ The set of rules used to check your code is highly configurable. A Checkstyle co
 You can create custom configurations using the plugin's Checkstyle configuration editor or even use an existing Checkstyle configuration file from an external location.
 
 You can see violations in your workspace as shown in below figure. 
-image::images/checkstyle.png[It depicts violations shown by checkstyle]
+
+[[img-checkstyle]]
+.Depicts-Checkstyle-Violations
+image::images/checkstyle.png["checkstyle", width = "800" , link="images/checkstyle.png"]
+
+&#160; +
 
 === Usage
 So, once projects are created, follow steps mentioned below, to activate checkstyle:   
@@ -37,7 +42,7 @@ So, once projects are created, follow steps mentioned below, to activate checkst
 . Open the properties of the project you want to get checked.
 
 [[img-checkstyle]]
-.checkstyle2
+.Click-on-properties
 image::images/checkstyle2.png["checkstyle2", width = "800" , link="images/checkstyle2.png"] 
 
 &#160; +
@@ -46,13 +51,23 @@ image::images/checkstyle2.png["checkstyle2", width = "800" , link="images/checks
 . Select the Checkstyle section within the properties dialog .  
 
    
-     image::images\checkstyle3.png[select checkStyle]  
+[[img-checkstyle3]]
+.select-checkstyle
+image::images/checkstyle3.png["checkstyle3", width = "800" , link="images/checkstyle3.png"] 
+
+&#160; +
+  
 
 
 . Activate Checkstyle for your project by selecting the Checkstyle active for this project check box and press OK
 
 
-     image::images\checkstyle4.png[select checkStyle active]  
+[[img-checkstyle4]]
+.Activate-checkstyle
+image::images/checkstyle4.png["checkstyle4", width = "800" , link="images/checkstyle4.png"] 
+
+&#160; +
+  
 
 
 
@@ -62,7 +77,12 @@ After Checkstyle has finished checking your code please look into your Eclipse P
 There should be some warnings from Checkstyle. This warnings point to the code locations where your code violates the preconfigured Checks configuration.
 
 
-image::images\checkstyle5.png[show view]  
+[[img-checkstyle5]]
+.view-checkstyle
+image::images/checkstyle5.png["checkstyle5", width = "800" , link="images/checkstyle5.png"] 
+
+&#160; +
+  
 
 
 
