@@ -135,7 +135,21 @@ SonarQube has got a very efficient way of navigating, a balance between high-lev
  OASP4J IDE comes preinstalled with SonarQube.
 To configure it , please follow below steps:
 
-. 
+.  Go to Window > Preferences > SonarQube > Servers.
+
+[[img-sonarqube1]]
+.Configure_in_IDE
+image::images/sonarqube1.png["sonarqube1", width = "800" , link="images/sonarqube1.png"] 
+
+&#160; +
+
+
+
+
+   SonarQube in Eclipse is pre-configured to access a local SonarQube server listening on http://localhost:9000/. 
+   You can edit this server, delete it or add new ones.
+   
+
 
 
 
