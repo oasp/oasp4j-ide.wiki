@@ -165,6 +165,31 @@ image::images/pmd_run.png["pmd_run", width = "800" , link="images/pmd_run.png"]
 &#160; +
 
 
+Now you can see a bug mark on the source code, double click the bug mark, Bug Explorer will be shown ( You can also navigate to Window->Show View->Other->PMD->Violations Overview).
+
+*How To Generate Reports Using PMD?*
+
+You can generate reports in various formats by using PMD, you can configure this in PMD settings (please check the screenshot below)pmd_select_reports
+
+[[img-pmd_select_reports]]
+.PMD_Reports
+image::images/pmd_select_reports.png["pmd_select_reports", width = "800" , link="images/pmd_select_reports.png"] 
+
+&#160; +
+
+
+You can see below how to generate reports using PMD (please check the screenshot below)
+
+[[img-pmd_generate_reports]]
+.PMD_Generate_Reports
+image::images/pmd_generate_reports.png["pmd_generate_reports", width = "800" , link="images/pmd_generate_reports.png"] 
+
+&#160; +
+
+
+
+
+
 
 
 
