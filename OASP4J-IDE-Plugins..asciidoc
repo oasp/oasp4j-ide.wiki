@@ -198,6 +198,18 @@ image::images/unlink-with-project.png["unlink-with-project", width = "600" , lin
 &#160; +
 
 
+Advanced Configuration
+
+Additional settings (such as markers for new issues) are available through Window > Preferences > SonarQube
+
+[[img-eclipse-settings]]
+.eclipse-settings
+image::images/eclipse-settings.png["eclipse-settings", width = "600" , link="images/eclipse-settings.png"] 
+
+&#160; +
+
+
+
 
 
 
