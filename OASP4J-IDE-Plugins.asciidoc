@@ -321,6 +321,58 @@ image::images/soap-preferences.png["soap-preferences", width = "600" , link="ima
 
 &#160; +
 
+Soap ui Perspective can be opened as shown in below pictures
+
+
+[[img-soap-perspective]]
+.soap-perspective
+image::images/soap-perspective.png["soap-perspective", width = "600" , link="images/soap-perspective.png"] 
+
+&#160; +
+
+*Creation of new Project*
+
+Once Soap UI perspective is opened, right click on projects and "select New Soap UI Project"
+
+[[img-soap-new-project]]
+.soap-new-project
+image::images/soap-new-project.png["soap-new-project", width = "600" , link="images/soap-new-project.png"] 
+
+&#160; +
+
+
+Once above option is selected, a new dialog is opened as shown below:
+
+
+[[img-soap-create-new-project]]
+.soap-create-new-project
+image::images/soap-create-new-project.png["soap-create-new-project", width = "600" , link="images/soap-create-new-project.png"] 
+
+&#160; +
+
+
+Provide initial wsdl and project name, and your soap project is created and ready for testing your webservice.
+
+[[img-soap-req-response]]
+.soap-req-response
+image::images/soap-req-response.png["soap-req-response", width = "600" , link="images/soap-req-response.png"] 
+
+&#160; +
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
