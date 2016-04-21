@@ -3,7 +3,7 @@ toc::[]
 
 = OASP4J IDE Plugins: 
 
-Since an application’s code can greatly vary, and every program can be written in lots of ways without being semantically different, OASP4J IDE comes with preinstalled and preconfigured plugins that use some kind of a probabilistic approach, usually based on pattern matching, to determine which pieces of code should be reviewed. These hints are a real time-saver, helping you to review incoming changes and prevent bugs from propagating into the released artifacts. It provides, CheckStyle,PMD, SonarQube,FindBugs.
+Since an application’s code can greatly vary, and every program can be written in lots of ways without being semantically different, OASP4J IDE comes with pre-installed and pre-configured plugins that use some kind of a probabilistic approach, usually based on pattern matching, to determine which pieces of code should be reviewed. These hints are a real time-saver, helping you to review incoming changes and prevent bugs from propagating into the released artifacts. It provides, CheckStyle,PMD, SonarQube,FindBugs.
 Details of each can be found in subsequent sections.
 
 == CheckStyle
@@ -15,7 +15,7 @@ http://eclipse-cs.sourceforge.net/[CheckStyle] is a Open Source development tool
 With the Checkstyle IDE Plugin your code is constantly inspected for coding standard deviations. Within the Eclipse workbench you are immediately notified of problems via the Eclipse Problems View and source code annotations similar to compiler errors or warnings.
 This ensures an extremely short feedback loop right at the developers fingertips.
 
-=== Why to use it?
+=== Why use it?
 
 If your development team consists of more than one person, then obviously a common ground for coding standards (formatting rules, line lengths etc.) must be agreed upon - even if it is just for practical reasons to avoid superficial, format related merge conflicts.
 Checkstyle Plugin helps you define and easily apply those common rules.
@@ -97,7 +97,7 @@ Also note the editor annotations - they are there to make it even easier to see 
 
 http://findbugs.sourceforge.net/[FindBugs]is an open source project for a static analysis of the Java bytecode to identify potential software bugs. Findbugs provides early feedback about potential errors in the code. 
 
-=== Why to use it?
+=== Why use it?
 
 It scans your code for bugs, breaking down the list of bugs in your code into a ranked list on a 20-point scale. The lower the number, the more hardcore the bug.This helps the developer to access these problems early in the development phase.
 
@@ -127,7 +127,7 @@ image::images\FindBugs4.png[bug Explorer]
 === What is PMD ?
 https://pmd.github.io/[PMD] stands for Programming Mistake Detector. It is a free source code analysis tool which helps you to find the bugs in your java code and improve the code quality.
  
-=== Why to use it?
+=== Why use it?
 
 PMD is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, XML, XSL.
 Additionally it includes CPD, the copy-paste-detector. CPD finds duplicated code in Java, C, C++, C#, PHP, Ruby, Fortran, JavaScript. 
@@ -196,7 +196,7 @@ Now you can see the generated reports inside the project folder .
 http://www.sonarqube.org/[SonarQube] is an open platform to manage code quality.
 SonarQube is a web-based application. Rules, alerts, thresholds, exclusions, settings can be configured online. By leveraging its database, SonarQube not only allows to combine metrics altogether but also to mix them with historical measures.
 
-=== Why to use it?
+=== Why use it?
 It covers seven aspects of code quality like junits, coding rules,comments,complexity,duplications, architecture and design and potential bugs.
 SonarQube has got a very efficient way of navigating, a balance between high-level view, dashboard and defect hunting tools. This enables to quickly uncover projects and / or components that are in analysis to establish action plans.
 
