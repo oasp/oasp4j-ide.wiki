@@ -315,6 +315,16 @@ SoapUI is a free and open source cross-platform Functional Testing solution. Wit
  As soon as , IDE is configured, soapUI can be seen in Windows->Preferences.
 
 
+[[img-soap-preferences]]
+.soap-preferences
+image::images/soap-preferences.png["soap-preferences", width = "600" , link="images/soap-preferences.png"] 
+
+&#160; +
+
+
+
+
+
 
 
 
