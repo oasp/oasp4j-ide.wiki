@@ -307,7 +307,10 @@ SoapUI is an open-source web service testing application for service-oriented ar
 OASP4J IDE comes preinstalled with this plugin. 
 Note: There is no update site for this tool.
 
-=== Why to use it?
+=== Why use it?
+
+SoapUI is a free and open source cross-platform Functional Testing solution. With an easy-to-use graphical interface, and enterprise-class features, SoapUI allows you to easily and rapidly create and execute automated functional, regression, compliance, and load tests. In a single test environment, SoapUI provides complete test coverage and supports all the standard protocols and technologies.
+
 
 
 
