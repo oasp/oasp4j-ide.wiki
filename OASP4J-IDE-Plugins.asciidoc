@@ -359,6 +359,12 @@ image::images/soap-req-response.png["soap-req-response", width = "600" , link="i
 
 &#160; +
 
+So, once project is created, and if "create Requests" option is selected , while creation of project, a new request with all the details mentioned in provided WSDL is created.
+
+As , seen in above picture, when u click on "Request1 " node on project tree pane,on the left side request is generated automatically, and when u click on arrow button on tool bar,response is generated with the desired result.
+
+For load testing, and functional testing, https://www.soapui.org/functional-testing/structuring-and-running-tests.html[refer this link]
+
 
 
 
