@@ -3,7 +3,7 @@ toc::[]
 
 = OASP4J IDE Plugins: 
 
-Since an application’s code can greatly vary, and every program can be written in lots of ways without being semantically different, OASP4J IDE comes with pre-installed and pre-configured plugins that use some kind of a probabilistic approach, usually based on pattern matching, to determine which pieces of code should be reviewed. These hints are a real time-saver, helping you to review incoming changes and prevent bugs from propagating into the released artifacts. It provides, CheckStyle,PMD, SonarQube,FindBugs.
+Since an application’s code can greatly vary, and every program can be written in lots of ways without being semantically different, OASP4J IDE comes with pre-installed and pre-configured plugins that use some kind of a probabilistic approach, usually based on pattern matching, to determine which pieces of code should be reviewed. These hints are a real time-saver, helping you to review incoming changes and prevent bugs from propagating into the released artifacts. It provides, CheckStyle, SonarQube,FindBugs.
 Details of each can be found in subsequent sections.
 
 == CheckStyle
@@ -121,72 +121,6 @@ image::images\FindBugs3.png[ShowView bug Explorer]
 
 image::images\FindBugs4.png[bug Explorer]
 
-
-== PMD
-
-=== What is PMD ?
-https://pmd.github.io/[PMD] stands for Programming Mistake Detector. It is a free source code analysis tool which helps you to find the bugs in your java code and improve the code quality.
- 
-=== Why use it?
-
-PMD is a source code analyzer. It finds common programming flaws like unused variables, empty catch blocks, unnecessary object creation, and so forth. It supports Java, JavaScript, XML, XSL.
-Additionally it includes CPD, the copy-paste-detector. CPD finds duplicated code in Java, C, C++, C#, PHP, Ruby, Fortran, JavaScript. 
-It uses “rulesets” allow you to check your code for almost every wrong language use pattern you can come up with, and copy-paste detection to make it easier for you to follow the best practices of code reuse.
-PMD helps to find empty try/catch/finally statements, while/if statements, unnecessary object creation etc.
-PMD warning and problems are not exactly errors, but shows that particular code need to be improved.
-
-=== Installation and Usage
-OASP4J IDE can be used to accommodate PMD plugin as well.
-For Installing PMD Plugin from eclipse, select Help->Install New Software Then click add, then provide Name as PMD and Location as "http://sourceforge.net/projects/pmd/files/pmd-eclipse/update-site/"
-Then select the PMD version click next and accept the license details, it will install the PMD.
-
-*PMD Eclipse Configuration*
-
-After install, you can configure PMD from eclipse, Window->Preferences->Java->PMD
-
-Here you can apply PMD Rules, in order to utilizing different rules on PMD bug patterns, you can also configure different reports here
-
-
-[[img-pmd_config]]
-.PMD_config
-image::images/pmd_config.png["pmd_config", width = "800" , link="images/pmd_config.png"] 
-
-&#160; +
-
-*Running PMD*
-
-Then, Build the project using Project->Build Project. Right click on the project, and run the PMD according to following screenshot.
-
-
-[[img-pmd_run]]
-.PMD_run
-image::images/pmd_run.png["pmd_run", width = "800" , link="images/pmd_run.png"] 
-
-&#160; +
-
-
-Now you can see a bug mark on the source code, double click the bug mark, Bug Explorer will be shown ( You can also navigate to Window->Show View->Other->PMD->Violations Overview).
-
-*How To Generate Reports Using PMD?*
-
-You can generate reports in various formats by using PMD, you can configure this in PMD settings (please check the screenshot below)pmd_select_reports
-
-[[img-pmd_select_reports]]
-.PMD_Reports
-image::images/pmd_select_reports.png["pmd_select_reports", width = "800" , link="images/pmd_select_reports.png"] 
-
-&#160; +
-
-
-You can see below how to generate reports using PMD (please check the screenshot below)
-
-[[img-pmd_generate_reports]]
-.PMD_Generate_Reports
-image::images/pmd_generate_reports.png["pmd_generate_reports", width = "800" , link="images/pmd_generate_reports.png"] 
-
-&#160; +
-
-Now you can see the generated reports inside the project folder .
 
 
 == SonarQube
