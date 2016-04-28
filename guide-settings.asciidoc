@@ -3,7 +3,7 @@ toc::[]
 
 = Settings
 
-The +oasp4j-ide+ requires settings to configure the arbitrary tools. These settings shall be distributed and maintained via the version-control-system (e.g. http://git-scm.com/[git]) of your project. To get an initial set of these settings we provide the https://github.com/oasp/oasp4j/tree/develop/settings[oasp4j-settings] as an initial script package that you can download from http://todo[here].
+The +oasp4j-ide+ requires settings to configure the arbitrary tools. These settings shall be distributed and maintained via the version-control-system (e.g. http://git-scm.com/[git]) of your project. To get an initial set of these settings we provide the https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-settings[oasp4j-settings] as an initial script package that you can download from http://search.maven.org/#search|ga|1|a%3A%22oasp4j-ide-settings%22[here].
 
 == Customize Settings
 You can easily customize the settings for the requirements of your project. There should be one person in a project repsonsible for this. Many tools simply provide as simple configuration mechanism so the provided configuration is directly used from your locally checked out repository. For more complex tools consult the following sections.
