@@ -4,4 +4,5 @@ Welcome to the OASP4J IDE! This is a tool to automatically setup and update the 
 
 To get started see our https://oasp.github.io/oasp4j-ide/presentations/overview/oasp4j-ide.html[slides], check our link:features[] and see our link:guide-usage[usage guide].
 
-
+*Disclaimer*:
+Due to legal issues (license restrictions and incompatibilities), we are not allowed to provide a release of the complete link:software-package[] for download on the web. Without any further access you need to build it your self following our instructions. However, we provide the link:script-package[tools] and link:config-package[configurations] for automatic configuration of the tools (esp. Eclipse IDE) as open-source and free download.
