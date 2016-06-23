@@ -224,7 +224,7 @@ image::images/analyse-project.png["analyse-project", width = "600" , link="image
 &#160; +
 
 To look for sonarqube analysed issue, go to Window->Show View-> Others->SonarQube->SonarQube Issues.
-Now you can see issues in soanrqube issues tab as shown
+Now you can see issues in sonarqube issues tab as shown
 
 [[img-sonarQube-issues-view]]
 .SonarQube-issues-view
