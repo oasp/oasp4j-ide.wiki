@@ -37,7 +37,7 @@ To "install" the +oasp4j-ide+ follow these simple steps:
 mvn -v
 ----
 +
-. If you get the correct home and version for java and maven your installation is sane.
+. If you get the correct home and version for java and maven your installation is same.
 . Start the +update-all-workspaces+ script.
 . You will now have a new scripts called +eclipse-<workspace>+ for each workspace. Start +eclipse-main+.
 . Now you will get your Eclipse IDE properly configured for your project.
