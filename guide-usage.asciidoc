@@ -9,7 +9,7 @@ This section explains you how to use the +oasp4j-ide+. First we explain the usag
 As a developer you are supported to setup your IDE within minutes. Only a minimum number of manual steps is required.
 
 === Prerequisites
-You need a client for your version-control-system (e.g. http://git-scm.com/[git]) properly installed on your machine. On Windows we recommend to use *Tortoise* for integration into _Windows Explorer_.
+You need a client for your version-control-system (e.g. http://git-scm.com/[git]) properly installed on your machine. On Windows we recommend to use Tortoise for integration into _Windows Explorer_.
 
 === Download
 For the +oasp4j-ide+ you need the following parts:
