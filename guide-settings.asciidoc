@@ -14,7 +14,7 @@ Eclipse stores its information in a +.metadata+ folder of your workspace. Unfort
 Therefore the settings provide templates for the eclipse workspace. These are merged with your existing settings so only the settings that should be managed by +oasp4j-ide+ are touched and the user can customize other settings in Eclipse to his personal needs.
 As described in the link:guide-usage[usage] you can setup or update all your Eclipse workspaces by just invoking the script +update-all-workspaces+.
 
-In the folder https://github.com/oasp/oasp4j/tree/develop/settings/eclipse/workspace[settings/eclipse/workspace] you will find the following sub-folders:
+In the folder settings/eclipse/workspace you will find the following sub-folders:
 
 * +setup+ +
 Contains settings that should be configured when a new workspace is initializes. After that the user remains control over these settings.
