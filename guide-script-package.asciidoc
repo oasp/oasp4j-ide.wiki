@@ -10,3 +10,24 @@ and the actual content that you will get as ZIP file comes from https://github.c
 
 == Stable Release
 The latest stable release can be downloaded from http://repo1.maven.org/maven2/io/oasp/java/ide/[here].
+
+== Details of scripts
+
+*create-or-update-workspace*
+
+This script, when executed, will create a _conf_ directory in root of IDE distribution , which will hold all the settings and repositories related to maven.
+This will also create a script eclipse-main, which in turn when executed , will open eclipse with main workspace.
+
+*update-all-workspaces*
+
+You can use update-all-workspaces.bat whenever you create a new project folder in your workspaces folder to separate different project-workspaces. This update will create new Eclipse start batches allowing to run a number of Eclipse instances using different workspaces in parallel.
+
+*variables*
+
+This script holds all varialbles, which are used within entire distribution, for setting up of environment and paths.
+
+*environment_project*
+
+
+
+
