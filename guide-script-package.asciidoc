@@ -26,7 +26,21 @@ You can use update-all-workspaces.bat whenever you create a new project folder i
 
 This script holds all varialbles, which are used within entire distribution, for setting up of environment and paths.
 
-*environment_project*
+*environment-project*
+
+This script assigns all variables like maven_home, Java_home etc.
+
+*eclipse-start*
+
+This script is called when eclipse-main or eclipse-{projectfolder} script is being executed, which opens up eclipse.
+
+*update-eclipse-workspace-settings
+
+This script is used for updating the settings of the settings folder in your workspace with the current settings available in your eclipse instance.
+ Basically, this script is the entry point for sharing your own eclipse settings to your project mates.
+Just a remark: this script will not add additional settings from eclipse to the settings folder. It will just update existing settings. So the algorithm will just compare every property of every file in the settings/eclipse.
+
+
 
 
 
