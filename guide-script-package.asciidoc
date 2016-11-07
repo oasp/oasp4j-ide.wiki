@@ -34,7 +34,7 @@ This script assigns all variables like maven_home, Java_home etc.
 
 This script is called when eclipse-main or eclipse-{projectfolder} script is being executed, which opens up eclipse.
 
-*update-eclipse-workspace-settings
+*update-eclipse-workspace-settings*
 
 This script is used for updating the settings of the settings folder in your workspace with the current settings available in your eclipse instance.
  Basically, this script is the entry point for sharing your own eclipse settings to your project mates.
