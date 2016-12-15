@@ -4,6 +4,7 @@ OASP4J-IDE already brings a lot of integration out of the box. This page is for 
 
 == Windows
 Preparation:
+
 * Please copy `IDEenv.bat` from https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-scripts/src/main/resources/system[system] folder into a central `scripts` folder (e.g. `C:\Users\MYLOGIN\scripts` or `C:\Program Files\scripts`)
 * Ensure that this `scripts` directory is added to your system path:
 ** Got to `Computer > Properties > Advanced system settings > Environment Variables`
@@ -13,3 +14,10 @@ Preparation:
 ** Confirm with `OK` (3 times)
 
 === MS DOS
+
+=== ConEMU
+
+=== Cygwin
+
+=== Powershell
+
