@@ -3,4 +3,5 @@
 * link:guide-script-package[script package]
 * link:guide-settings[settings]
 * link:guide-software-package[software package]
+* link:guide-integration[integration]
 * link:OASP4J-IDE-Plugins[IDE Plugins Guide]
