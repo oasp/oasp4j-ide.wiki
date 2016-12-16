@@ -40,9 +40,24 @@ https://conemu.github.io/[ConEmu] is a great extension that brings additional fe
 Now you have the option `ConEmu here` if you right click on a folder in `Windows Explorer` that will open a new tab in `ConEmu` and automatically setup your environment according to the OASP4J-IDE project containing the folder (if any, see above).
 
 === Cygwin
+TODO
 
 === Powershell
+TODO
 
 == Eclipse
+You might want to open a terminal directly as view inside your Eclipse IDE. Therefore the link:guide-software-package[software package] ships with the http://marketplace.eclipse.org/content/tm-terminal[TM terminal] plugin.
+Further the link:guide-settings[settings] already configure that plugin so it automatically sets the environment properties correctly. In other words the integration comes out of the box.
+
+To use it all you need to do is to follow these steps:
+
+* Open the `Terminal` view (`Window > Show View > Other > Terminal > Terminal > OK`). 
+* Click on the `monitor icon` from the left of the icon bar of the `Terminal` view.
+* Choose terminal (e.g. `Local Terminal`) and confirm with `OK`
+* Execute `mvn -v` to verify your environment.
+
+== IntelliJ or WebStorm
+You might want to open a terminal directly as view inside your IDEA IDE, that already ships with a feature for this out of the box. If you start your IDE via the `start-idea` script provided by OASP4J-IDE then everything is configured and your environment is set automatically.
 
 == Linux
+TODO
