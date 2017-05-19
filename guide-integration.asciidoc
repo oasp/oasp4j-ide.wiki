@@ -40,7 +40,23 @@ https://conemu.github.io/[ConEmu] is a great extension that brings additional fe
 Now you have the option `ConEmu here` if you right click on a folder in `Windows Explorer` that will open a new tab in `ConEmu` and automatically setup your environment according to the OASP4J-IDE project containing the folder (if any, see above).
 
 === Cygwin
-TODO
+Ensure to have `chere` installed in cygwin. Otherwise go the cygwin setup and install it. Then run a cygwin terminal as administrator and call this command: `chere -i -t mintty`. Now you will have the option `Bash Prompt Here` in your WindowsExplorer context menu. 
+
+In order to integrate with `oasp4j-ide` you simply add the line `. ~/IDEenv.sh` this to your `~/.bashrc`.
+The `IDEenv.sh` shall be located in your unix home directory (`~/IDEenv.sh`) with this content:
+[source,bash]
+--------
+CWD=$PWD
+while ! [ -e scripts/environment-project.sh ] && [ "$PWD" != "/" ]
+do
+  cd ..
+done
+if [ -e scripts/environment-project.sh ]
+then
+  . scripts/environment-project.sh
+fi
+cd $CWD
+--------
 
 === Powershell
 TODO
