@@ -38,7 +38,7 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 . Install http://update.eclemma.org/[EclEmma] (for JUnit code coverage)
 . Install http://www.objectaid.com/update/current[ObjectAid] (for UML support)
 . Install http://subclipse.tigris.org/update_1.10.x[subclipse] (in case SVN support is needed. Exclude Subclipse Integration for Mylyn, Subversion Revision Graph and JNA Library)
-. Install http://dist.springsource.com/release/TOOLS/update/e4.4/[STS] (in case Spring Tools are needed. Install Spring IDE [AOP | Batch | Security] Extension, Spring IDE Maven Support, Eclipse Quicksearch and Spring IDE Core)
+. Install http://dist.springsource.com/release/TOOLS/update/e4.7/[STS] (in case Spring Tools are needed. Install Spring IDE [AOP | Batch | Security] Extension, Spring IDE Maven Support, Eclipse Quicksearch and Spring IDE Core)
 . Install http://basti1302.github.com/startexplorer/update/[StartExplorer] (for support to open current item in file manager of your OS)
 . Install http://marketplace.eclipse.org/content/tm-terminal[TM Terminal]
 . Install http://download.eclipse.org/egit/github/updates/[github mylyn integration]
