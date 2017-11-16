@@ -17,7 +17,7 @@ This nice feature can be added to many other tools.
 If you want to have tabs for windows explorer simply install http://en.ejie.me/[Clover]
 
 .Tabs in Windows Explorer
-image::images/tools-tabs-exlorer.png["tabs in windows explorer"]
+image::images/tools-tabs-explorer.png["tabs in windows explorer"]
 
 === Tabs for SSH
 If you want to have tabs for your SSH client http://www.putty.org/[Putty] (or even better http://www.9bis.net/kitty/[Kitty] that comes with https://winscp.net/[WinSCP] integration) you simply install https://github.com/jimradford/superputty#superputty-application[SuperPutty]
