@@ -1,8 +1,11 @@
-=Tools
+:toc: macro
+toc::[]
+
+= Tools
 
 This page is a general guide and collection to boost your productivity by using proper tools.
 
-==Tabs everywere
+== Tabs everywere
 Many people got used to _tabs_ that have been introduced by all major browsers:
 
 .Tabs in Firefox
