@@ -39,6 +39,22 @@ https://conemu.github.io/[ConEmu] is a great extension that brings additional fe
 
 Now you have the option `ConEmu here` if you right click on a folder in `Windows Explorer` that will open a new tab in `ConEmu` and automatically setup your environment according to the OASP4J-IDE project containing the folder (if any, see above).
 
+=== ConEMU and StartExplorer
+
+You can even integrate the Eclipse StartExplorer plug-in and ConEMU to open up console right from the file tree of eclipse into ConEMU. You can do this by adding a custom command to StartExplorer:
+
+1. Open up eclipse
+2. Open Window > Preferences
+3. Select StartExplorer > Custom Commands on the left
+4. Add on the right and setup the following command: `"C:\Program Files\ConEmu\ConEmu64.exe" -Dir ${resource_path} -runlist cmd.exe /k ""%ConEmuBaseDir%\CmdInit.cmd" & "IDEenv"" -cur_console:n`
+Be aware that you potentially have to adapt the `ConEmu*.exe` path to match your installation.
++
+You can even add a shell login if you installed git bash on your machine. Please be aware to potentially adapt the `sh.exe` url to match your installation: `"C:\Program Files\ConEmu\ConEmu64.exe" -Dir ${resource_path} -runlist cmd.exe /k ""%ConEmuBaseDir%\CmdInit.cmd" & "IDEenv" & "%SYSTEMDRIVE%\Program Files\Git\bin\sh.exe" --login" -cur_console:n` 
+5. State two times the "Name for *" to your choice like "ConEMU"
+6. OK -> OK
+7. Right click on any folder/file in your eclipse file explorer and select StartExplorer > Custom Commands > ConEMU.
+8. You will get a initialized console at the file/folder location! Have fun!
+
 === Cygwin
 Ensure to have `chere` installed in cygwin. Otherwise go the cygwin setup and install it. Then run a cygwin terminal as administrator and call this command: `chere -i -t mintty`. Now you will have the option `Bash Prompt Here` in your WindowsExplorer context menu. 
 
