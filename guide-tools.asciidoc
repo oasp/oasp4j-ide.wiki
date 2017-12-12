@@ -37,6 +37,7 @@ See link:guide-integration[] for integration of ConEmu with oasp4j-ide.
 There are tons of helpful browser plugins out there and it might be a matter of personal taste what you like to have installed. However, as we are heavily using github we want to promote https://github.com/buunguyen/octotree#octotree[octotree].
 
 == Windows Helpers
+
 === Real text editor
 A real developer needs a real text editor and not windows build in `notepad`.
 The most common choice is https://notepad-plus-plus.org/[Notepad++].
