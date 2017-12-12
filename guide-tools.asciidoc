@@ -35,3 +35,21 @@ See link:guide-integration[] for integration of ConEmu with oasp4j-ide.
 
 == Browser Plugins
 There are tons of helpful browser plugins out there and it might be a matter of personal taste what you like to have installed. However, as we are heavily using github we want to promote https://github.com/buunguyen/octotree#octotree[octotree].
+
+== Windows Helpers
+=== Real text editor
+A real developer needs a real text editor and not windows build in `notepad`.
+The most common choice is https://notepad-plus-plus.org/[Notepad++].
+=== Real compression tool
+You need to deal with ZIP files, TGZ, dpkg, etc.? Just install http://www.7-zip.org/[7zip] and forget about windows build-in ZIP support (that is buggy with long file paths, etc.).
+=== Sysinternal Tools
+A real developer will quickly notice that windows build in tools to analyze processes, network connections, autostarts, etc. are quite poor. So what you really want is the https://docs.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite[Sysinternals-Suite]. Make process-explorer your https://www.ricksdailytips.com/make-process-explorer-default-task-manager/[default task manager] asap. Use autoruns to prevent nasty backround things to be started automatically. Use tcpview to figure out which process is blocking port 8080, etc.
+=== Cope with file locks
+Did you ever fail to delete a file or directory that was locked by some process and you did not even know which one it was?
+Then you might love https://www.iobit.com/en/iobit-unlocker.php[IoBit Unlocker].
+See also https://www.howtogeek.com/128680/HOW-TO-DELETE-MOVE-OR-RENAME-LOCKED-FILES-IN-WINDOWS/[this article].
+=== Linux
+Install https://www.cygwin.com/[Cygwin] and get your bash in windows with ssh-agent, awk, sed, tar, and all the tools you love or hate.
+=== X11
+Want to connect via SSH and need to open an X11 app from the server? Want to see the GUI on your windows desktop?
+No problem: Install https://sourceforge.net/projects/vcxsrv/[VcXsrv].
