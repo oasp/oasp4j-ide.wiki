@@ -69,3 +69,13 @@ Install https://www.cygwin.com/[Cygwin] and get your bash in windows with ssh-ag
 === X11
 Want to connect via SSH and need to open an X11 app from the server? Want to see the GUI on your windows desktop?
 No problem: Install https://sourceforge.net/projects/vcxsrv/[VcXsrv].
+
+=== Keyboard Freak
+Are you the keyboard shortcut guy? Want to have shortcuts for things like « and » ?
+Then you should try https://www.autohotkey.com/[AutoHotKey].
+For the example (« and ») you can simply use this script to get started:
+```
+^<::Send {U+00AB}
+^+<::Send {U+00BB}
+```
+Now just press `[ctrl][<]` and `[ctrl][>]` (`[ctrl][shift][<]`). Next create shortcuts to launch your IDE, to open your favorite tool, etc.
