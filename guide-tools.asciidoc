@@ -38,12 +38,18 @@ There are tons of helpful browser plugins out there and it might be a matter of 
 
 == Windows Helpers
 
+=== Handle passwords
+For security you want complex passwords that differ for each account? For simplicity you only want to remember a single password? Want to have both? Then you need to install https://keepass.info/[KeePass] right now.
+
 === Real text editor
 A real developer needs a real text editor and not windows build in `notepad`.
 The most common choice is https://notepad-plus-plus.org/[Notepad++].
 
 === Real compression tool
 You need to deal with ZIP files, TGZ, dpkg, etc.? Just install http://www.7-zip.org/[7zip] and forget about windows build-in ZIP support (that is buggy with long file paths, etc.).
+
+=== Smarter clipboard
+You want to paste something from the clipboard but meanwhile you had to copy something else? Just one of many things you can easily do with http://ditto-cp.sourceforge.net/[ditto].
 
 === Sysinternal Tools
 A real developer will quickly notice that windows build in tools to analyze processes, network connections, autostarts, etc. are quite poor. So what you really want is the https://docs.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite[Sysinternals-Suite]. Make process-explorer your https://www.ricksdailytips.com/make-process-explorer-default-task-manager/[default task manager] asap. Use autoruns to prevent nasty backround things to be started automatically. Use tcpview to figure out which process is blocking port 8080, etc.
