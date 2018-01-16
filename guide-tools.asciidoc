@@ -79,3 +79,9 @@ For the example (« and ») you can simply use this script to get started:
 ^+<::Send {U+00BB}
 ```
 Now just press `[ctrl][<]` and `[ctrl][>]` (`[ctrl][shift][<]`). Next create shortcuts to launch your IDE, to open your favorite tool, etc.
+
+=== Paint anywhere on your desktop
+Do you collaborate sharing your screen, and want to mark a spot on top of what you see? Use http://epic-pen.com/[Epic Pen] to do just that.
+
+=== analyze graphs
+Need to visualise complex graph structures? Convert them to https://en.wikipedia.org/wiki/Trivial_Graph_Format[Trivial Graph Format] (.tgf) an run https://www.yworks.com/products/yed[yEd] to get an interactive visualization of your graph.
