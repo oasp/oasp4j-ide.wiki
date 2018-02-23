@@ -1,0 +1,23 @@
+SonarQube is the recommended tool for continuous quality analysis. Ideally you will get it out-of-the-box and pre-configured with `ProductionLine`.
+
+== Prerequisites
+You need to have SonarQube version `6.7.1` (LTS) or above.
+The following plugins need to be installed:
+
+* https://github.com/racodond/sonar-css-plugin[CSS / SCSS / Less]
+* http://checkstyle.sourceforge.net/[Checkstyle]
+* https://github.com/SonarQubeCommunity/sonar-findbugs/[Findbugs]
+* https://github.com/SonarQubeCommunity/sonar-pmd[PMD]
+* http://redirect.sonarsource.com/plugins/csharp.html[SonarC#]
+* http://redirect.sonarsource.com/plugins/typescript.html[SonarTS]
+* http://redirect.sonarsource.com/plugins/xml.html[SonarXML]
+* https://github.com/RIGS-IT/sonar-xanitizer[Web]
+* https://github.com/oasp-forge/sonarqube-devon-plugin/[Devon Java Rules]
+
+== Quality Profiles
+Import all quality profiles from https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-settings/src/main/settings/sonarqube/profiles/[here].
+
+Each profile should be set as default.
+
+== Quality Gates
+Import the quality gate(s) of your choice from https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-settings/src/main/settings/sonarqube/gates/[here].
