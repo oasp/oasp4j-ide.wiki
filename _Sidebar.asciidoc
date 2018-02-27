@@ -6,3 +6,4 @@
 * link:guide-integration[integration]
 * link:OASP4J-IDE-Plugins[IDE Plugins Guide]
 * link:SonarQube[]
+* link:guide-sonar-qube[]
