@@ -22,7 +22,6 @@ Each profile should be set as default. If you hit issues in your projects (missi
 Further the following rules are not activated in our config because they only make sense in specific situations and need to be configured according to your project:
 
 * `squid:S1451` (Track lack of copyright and license headers)
-* `checkstyle:com.puppycrawl.tools.checkstyle.checks.imports.ImportControlCheck`
 
 == Quality Gates
 Import the quality gate(s) of your choice from https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-settings/src/main/settings/sonarqube/gates/[here].
