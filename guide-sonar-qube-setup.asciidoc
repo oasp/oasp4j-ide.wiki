@@ -1,8 +1,15 @@
 SonarQube is the recommended tool for continuous quality analysis. Ideally you will get it out-of-the-box and pre-configured with `ProductionLine`.
 
 == Prerequisites
-You need to have SonarQube version `6.7.1` (LTS) or above.
-The following plugins need to be installed:
+You need to have the following components installed on your server:
+
+* https://www.sonarqube.org/downloads/[SonarQube] version `6.7.1` (LTS) (or above)
+* http://www.oracle.com/technetwork/java/javase/downloads/[Java/JDK] version `1.8`
+* https://nodejs.org/[NodeJS] (latest LTS)
+* https://docs.npmjs.com/getting-started/installing-node#2-update-npm[NPM] (simply do `npm install -g npm@latest`)
+* https://palantir.github.io/tslint/[TSLint] (simply do `npm install -g tslint`)
+
+Inside SonarQube you need to install the following plugins (most of them via `Marketplace` as admin):
 
 * https://github.com/racodond/sonar-css-plugin[CSS / SCSS / Less]
 * http://checkstyle.sourceforge.net/[Checkstyle]
@@ -24,4 +31,6 @@ Further the following rules are not activated in our config because they only ma
 * `squid:S1451` (Track lack of copyright and license headers)
 
 == Quality Gates
-Import the quality gate(s) of your choice from https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-settings/src/main/settings/sonarqube/gates/[here].
+Quality gates unfortunately can not be imported and exported. 
+
+TODO Screenshot
