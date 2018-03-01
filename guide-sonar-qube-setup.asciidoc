@@ -20,6 +20,7 @@ Inside SonarQube you need to install the following plugins (most of them via `Ma
 * http://redirect.sonarsource.com/plugins/xml.html[SonarXML]
 * https://github.com/RIGS-IT/sonar-xanitizer[Web]
 * https://github.com/oasp-forge/sonarqube-devon-plugin/[Devon Java Rules]
+* https://www.owasp.org/index.php/OWASP_SonarQube_Project[OWASP]
 
 == Quality Profiles
 Import all quality profiles from https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-settings/src/main/settings/sonarqube/profiles/[here].
