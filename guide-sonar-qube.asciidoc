@@ -12,3 +12,9 @@ TODO
 == Review view
 
 TODO
+
+== Links and resources
+
+* https://www.sonarqube.org/features/centralization/
+* https://www.sonarqube.org/features/issues-tracking/
+* https://docs.sonarqube.org/display/SONAR/Documentation
