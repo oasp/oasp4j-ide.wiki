@@ -3,7 +3,7 @@ toc::[]
 
 = Usage
 
-This section explains you how to use the +oasp4j-ide+. First we explain the usage from a developer perspective. For advanced usage there is also a section for the architect (technical lead).
+This section explains you how to use the `oasp4j-ide`. First we explain the usage from a developer perspective. For advanced usage there is also a section for the architect (technical lead).
 
 == Developer Usage
 As a developer you are supported to setup your IDE within minutes. Only a minimum number of manual steps is required.
@@ -12,24 +12,24 @@ As a developer you are supported to setup your IDE within minutes. Only a minimu
 You need a client for your version-control-system (e.g. http://git-scm.com/[git]) properly installed on your machine. On Windows we recommend to use Tortoise for integration into _Windows Explorer_.
 
 === Download
-For the +oasp4j-ide+ you need the following parts:
+For the `oasp4j-ide` you need the following parts:
 
 * http://repo1.maven.org/maven2/io/oasp/java/ide/oasp4j-ide-scripts/[oasp4j-ide-scripts] +
-the link:guide-script-package[script-package] named +oasp4j-ide-scripts-<version>.zip+
-* a link:guide-software-package[software-package] named +oasp4j-ide-software-<version>.zip+
+the link:guide-script-package[script-package] named `oasp4j-ide-scripts-<version>.zip`
+* a link:guide-software-package[software-package] named `oasp4j-ide-software-<version>.zip`
 * http://repo1.maven.org/maven2/io/oasp/java/ide/oasp4j-ide-settings/[oasp4j-ide-settings] +
 the link:guide-settings[settings] that are checked into your version-control repository by the xref:architect-usage[architect].
 
-WARNING: First download any ZIP file to local disc before extracting. Avoid using windows explorer internal ZIP support that might cause trouble with long filenames. Instead use +Extract here+ feature (e.g. from http://www.7-zip.org/[7-zip]).
+WARNING: First download any ZIP file to local disc before extracting. Avoid using windows explorer internal ZIP support that might cause trouble with long filenames. Instead use `Extract here` feature (e.g. from http://www.7-zip.org/[7-zip]).
 
 === Install
-To "install" the +oasp4j-ide+ follow these simple steps:
+To "install" the `oasp4j-ide` follow these simple steps:
 
 . Create the _project directory_ as a new directory of your choice for your project. Avoid long paths and white spaces to prevent trouble.
 . Extract the link:guide-script-package[script-package] into the _project directory_.
 . Extract the link:guide-software-package[software-package] into the _project directory_.
-. Checkout your project from the version-control-system into the main workspace (+workspaces/main/+) of your _project directory_.
-. Start the +console+ script in your _project directory_.
+. Checkout your project from the version-control-system into the main workspace (`workspaces/main/`) of your _project directory_.
+. Start the `console` script in your _project directory_.
 . In the console type this command 
 +
 [source,shell]
@@ -38,26 +38,26 @@ mvn -v
 ----
 +
 . If you get the correct home and version for java and maven your installation is same.
-. Start the +update-all-workspaces+ script.
-. You will now have a new scripts called +eclipse-<workspace>+ for each workspace. Start +eclipse-main+.
+. Start the `update-all-workspaces` script.
+. You will now have a new scripts called `eclipse-«workspace»` for each workspace. Start `eclipse-main`.
 . Now you will get your Eclipse IDE properly configured for your project.
 . Import all your projects and have fun. Happy hacking.
 
 === Working with multiple workspaces
 If you are working on different branches in parallel you typically want to use multiple workspaces. 
 
-. Go to the +workspaces+ folder in your _project directory_ and create a new folder with the name of your choice (e.g. +release2.1+). 
+. Go to the `workspaces` folder in your _project directory_ and create a new folder with the name of your choice (e.g. `release2.1`). 
 . Check out the according branch (typically into that workspace folder). 
-. Run the +update-all-workspaces+ script again and your workspace will be initialized. 
-. Start the according +eclipse-<workspace>+ script and import your projects from the corresponding branch.
+. Run the `update-all-workspaces` script again and your workspace will be initialized. 
+. Start the according `eclipse-«workspace»` script and import your projects from the corresponding branch.
 
 You can have multiple instances of eclipse running for each workspace in parallel. To distinguish these instances you will find the workspace name in the title of eclipse.
 
 === Advanced Comfort
-For Windows we provide a comfort feature so you can open a console directly from Windows Explorer where the environment variables are properly set for your +oasp4j-ide+. This has to be done only once on your computer:
+For Windows we provide a comfort feature so you can open a console directly from Windows Explorer where the environment variables are properly set for your `oasp4j-ide`. This has to be done only once on your computer:
 
-. Copy the file +system/IDEenv.bat+ to a folder in your path. If you use a new folder (e.g. +C:\Program Files\scripts+) you can add it to your Path via +Computer > Properties > Advanced system settings > Advanced > Environment Variables+. Select +PATH+ from +user variables+ and click +Edit+. Then add the character +;+ and the absolute path to your folder to the end of the existing +Variable_value+.
-. Open a command-line (+cmd+) and call
+. Copy the file `system/IDEenv.bat` to a folder in your path. If you use a new folder (e.g. `C:\Program Files\scripts`) you can add it to your Path via `Computer > Properties > Advanced system settings > Advanced > Environment Variables`. Select `PATH` from `user variables` and click `Edit`. Then add the character `;` and the absolute path to your folder to the end of the existing `Variable_value`.
+. Open a command-line (`cmd`) and call
 +
 [source,shell]
 ----
@@ -68,11 +68,11 @@ There should be no error message. Otherwise if you get the following error messa
 +
 > 'IDEenv' is not recognized as an internal or external command, operable program or batch file.
 +
-. Right click on the file +system/IDEenv.reg+ and choose +Merge+ from the context menu. Confirm all warnings (+User Account Control+ and +Registry Editor+) with +Yes+ and the last dialog with +OK+.
-. Chose an arbitrary folder from your _project directory_ (e.g. +workspaces+) and right click on it.
-. From the context menu choose the new option +Open CMD here+.
+. Right click on the file `system/IDEenv.reg` and choose `Merge` from the context menu. Confirm all warnings (`User Account Control` and `Registry Editor`) with `Yes` and the last dialog with `OK`.
+. Chose an arbitrary folder from your _project directory_ (e.g. `workspaces`) and right click on it.
+. From the context menu choose the new option `Open CMD here`.
 . You should get a new console with this message 
 +
 > IDE environment has been initialized.
 +
-. Type +mvn -v+ as above to verify your installation.
+. Type `mvn -v` as above to verify your installation.
