@@ -3,7 +3,7 @@ toc::[]
 
 = Software Package
 
-The +oasp4j-ide+ requires a software package. This section explains how to build one yourself.
+The `oasp4j-ide` requires a software package. This section explains how to build one yourself.
 
 == Layout
 The software package is a simple ZIP file with the following structure:
@@ -15,23 +15,23 @@ The software package is a simple ZIP file with the following structure:
 ** tomcat
 ** ...
 
-So for each tool you have a simple folder inside the +software+ folder that is named after the tool by convention in lowercase. If a tool folder contains a +bin+ folder the +oasp4j-ide+ will automatically add it to the beginning of your +PATH+ variable (in the shell and not in your operating system). The entire concept implies that the tools are portable and do not require a real installation into the operating system (e.g. via Windows Registry settings). This way you can have multiple instances of the +oasp4j-ide+ "installed" on the same machine for different projects with different versions of the same tools that do not interfere with each other.
+So for each tool you have a simple folder inside the `software` folder that is named after the tool by convention in lowercase. If a tool folder contains a `bin` folder the `oasp4j-ide` will automatically add it to the beginning of your `PATH` variable (in the shell and not in your operating system). The entire concept implies that the tools are portable and do not require a real installation into the operating system (e.g. via Windows Registry settings). This way you can have multiple instances of the `oasp4j-ide` "installed" on the same machine for different projects with different versions of the same tools that do not interfere with each other.
 
-By intension the tool folders do not contain the version of the tool as configurations may refer to tools via their path and the idea is that the software package can be updated easy and smooth.
+By intention the tool folders do not contain the version of the tool as configurations may refer to tools via their path and the idea is that the software package can be updated easy and smooth.
 
 == Customization of environment
 
-If a tool needs extra initialization, you can create a batch file named "ide-config.bat" inside the tool directory. This file will be called during environment initialization (for example when a user opens "console.bat"), and allows you to do additional init work, without changing the main oasp-ide script files.
+If a tool needs extra initialization, you can create a batch file named `ide-config.bat` inside the tool directory. This file will be called during environment initialization (for example when a user opens `console.bat`), and allows you to do additional init work, without changing the main `oasp4j-ide` script files.
 
 == Tools
-For most of the tools you just download the official release and add the content to the folder in the layout above (resulting in e.g. +software/maven/bin/mvn+ and NOT +software/maven/apache-maven-3.2.0/bin/mvn+).
+For most of the tools you just download the official release and add the content to the folder in the layout above (resulting in e.g. `software/maven/bin/mvn` and NOT `software/maven/apache-maven-3.2.0/bin/mvn`).
 However, there are some specials to care about.
 
 === Eclipse
 Eclipse is typically the most complicated animal out of the tools. Here is a suggestion how to build your eclipse distribution:
 
-. Download the latest stable version of +Eclipse IDE for JEE developers+ from https://www.eclipse.org/downloads/
-. Unzip it to your +software+ folder and launch it
+. Download the latest stable version of `Eclipse IDE for JEE developers` from https://www.eclipse.org/downloads/
+. Unzip it to your `software` folder and launch it
 . Install http://andrei.gmxhome.de/eclipse/[any edit tools] (for easy compare with clipboard, etc.)
 . Install http://eclipse-cs.sf.net/update/[eclipse-cs] (for checkstyle support)
 . Install http://findbugs.cs.umd.edu/eclipse/[findbugs] (for findbugs support)
@@ -49,12 +49,12 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 . Install http://ifedorenko.github.com/m2e-extras/[m2e dynamic source code lookup] (as workaround if you can not see source-code while debugging maven projects)
 . Ensure you have https://github.com/oasp/oasp4j-ide/tree/master/oasp4j-ide-software/oasp4j-ide-eclipse-m2e[oasp4j-ide-eclipse-m2e] checked out and import this into your eclipse as existing Maven project. This will trigger the download and installation of some m2e extensions.
 . If not already available install http://download.eclipse.org/egit/updates[egit] (for git support)
-. In mylyn (+Task List+ view) click +Add Repository+ and then +Install More Connectors...+
-.. Install +hudson/jenkins+ connector
-. Download http://projectlombok.org/download.html[lombok.jar] into the +eclipse+ folder (for implicit get/setter, equals and hashCode support)
-.. Start the +lombok.jar+ to launch the installer UI.
-.. Click +Specify location...+ and choose your +eclipse+ folder.
-.. Click +Install/Update+.
+. In mylyn (`Task List` view) click `Add Repository` and then `Install More Connectors...`
+.. Install `hudson/jenkins` connector
+. Download http://projectlombok.org/download.html[lombok.jar] into the `eclipse` folder (for implicit get/setter, equals and hashCode support)
+.. Start the `lombok.jar` to launch the installer UI.
+.. Click `Specify location...` and choose your `eclipse` folder.
+.. Click `Install/Update`.
 .. Quit the installer
 . Install http://downloads.sonarsource.com/eclipse/eclipse/[sonar-ide] (for SonarQube support - temporary omitted due to issue #13)
 . Install additional plugins as needed (e.g. cobigen)
@@ -64,6 +64,6 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 Please read the license agreements of each plugin and only install what is suitable for you.
 
 == Creating the Software Package
-Finally you create a ZIP from your software folder. Open it and ensure the it has the specified xref:layout[layout] (it contains the +software+ folder as root with the tool folders inside).
+Finally you create a ZIP from your software folder. Open it and ensure the it has the specified xref:layout[layout] (it contains the `software` folder as root with the tool folders inside).
 
 You may want to use our https://github.com/oasp/oasp4j-ide/blob/master/oasp4j-ide-software/build.xml[ant script] for building the ZIP.
