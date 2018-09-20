@@ -32,6 +32,7 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 
 . Download the latest stable version of `Eclipse IDE for JEE developers` from https://www.eclipse.org/downloads/
 . Unzip it to your `software` folder and launch it
+. Install CobiGen
 . Install http://andrei.gmxhome.de/eclipse/[any edit tools] (for easy compare with clipboard, etc.)
 . Install http://eclipse-cs.sf.net/update/[eclipse-cs] (for checkstyle support)
 . Install http://findbugs.cs.umd.edu/eclipse/[findbugs] (for findbugs support)
@@ -42,6 +43,7 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 . Install http://basti1302.github.com/startexplorer/update/[StartExplorer] (for support to open current item in file manager of your OS)
 . Install http://marketplace.eclipse.org/content/tm-terminal[TM Terminal]
 . Install http://download.eclipse.org/egit/github/updates/[github mylyn integration]
+. Install http://download.eclipse.org/datatools/1.14.1.201712071719/repository/[Data Tools Platform]
 . Install http://www.soapui.org/eclipse/update/site.xml[SoapUI for service testing]
 . Install http://regex-util.sourceforge.net/update/[regex util]
 . Install https://m-m-m.github.io/eclipse-templatevariables/latest[TemplateVariables for advanced JDT templates]
@@ -57,7 +59,7 @@ Eclipse is typically the most complicated animal out of the tools. Here is a sug
 .. Click `Install/Update`.
 .. Quit the installer
 . Install http://downloads.sonarsource.com/eclipse/eclipse/[sonar-ide] (for SonarQube support - temporary omitted due to issue #13)
-. Install additional plugins as needed (e.g. cobigen)
+. Install additional plugins as needed
 . Remove any internal (non-public) update sites after installation
 . Test your Eclipse distribution.
 
