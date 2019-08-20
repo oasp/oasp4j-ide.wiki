@@ -18,6 +18,10 @@ devonfw® is an exclusive and registered (European Trademark) product of Capgemi
 See: https://tldrlegal.com/license/apache-license-2.0-(apache-2.0)
 ===============================
 
+The successor and replacement for `oasp4j-ide` is https://github.com/devonfw/devon-ide[devon-ide].
+
+Anything from here is old content for legacy support:
+
 Welcome to the OASP4J IDE! This is a tool to automatically setup and update the IDE (integrated development environment) of Java projects. It is part of the http://oasp.github.io/oasp4j[Open Application Standard Platform for Java (OASP4J)].
 
 *Attention*: If you came here to setup your IDE for OASP please refer to https://github.com/oasp/oasp4j/wiki/oasp-ide-setup[OASP IDE Setup].
